@@ -1,0 +1,255 @@
+# antalya-
+Antalya'nın gezilip görülecek yerlerini,tarihçesini,konumlarını bulabileceğiniz bir yer.
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antalya: Akdeniz'in İncisi | İnfografik Rehber</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .sticky-nav {
+            backdrop-filter: blur(10px);
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navigasyon -->
+    <nav class="fixed w-full z-50 sticky-nav border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600">ANTALYA<span class="text-orange-500">.</span></div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#tarihce" class="hover:text-blue-600 transition">Tarihçe</a>
+                <a href="#konum" class="hover:text-blue-600 transition">Konum</a>
+                <a href="#gezilecek" class="hover:text-blue-600 transition">Gezilecek Yerler</a>
+                <a href="#plajlar" class="hover:text-blue-600 transition">Plajlar</a>
+            </div>
+            <button class="bg-blue-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 transition">Keşfet</button>
+        </div>
+    </nav>
+
+    <!-- Hero Bölümü -->
+    <header class="h-screen flex items-center justify-center text-center text-white hero-gradient">
+        <div class="px-4">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4 drop-shadow-lg">Yeryüzündeki Cennet</h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-8 font-light drop-shadow-md">Kral Attalos'un mirası, Toroslar'ın eteğinde parlayan Akdeniz güneşi.</p>
+            <a href="#tarihce" class="inline-block animate-bounce text-3xl"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </header>
+
+    <!-- Tarihçe Bölümü -->
+    <section id="tarihce" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-slate-900 mb-2">Zaman Tünelinde Antalya</h2>
+            <div class="h-1 w-20 bg-blue-600 mx-auto"></div>
+        </div>
+
+        <div class="relative border-l-4 border-blue-200 ml-4 md:ml-0 md:left-1/2">
+            <!-- M.Ö. 159 -->
+            <div class="mb-10 ml-6 md:ml-0 relative">
+                <div class="absolute -left-10 md:-left-4 w-8 h-8 bg-blue-600 rounded-full border-4 border-white shadow"></div>
+                <div class="md:w-1/2 md:pr-12 md:text-right md:ml-auto md:translate-x-[-100%]">
+                    <h3 class="text-xl font-bold text-blue-600">M.Ö. 159 - Kuruluş</h3>
+                    <p class="text-slate-600">Bergama Kralı II. Attalos'un "Bana yeryüzündeki cenneti bulun" emriyle kurulan şehir, kurucusunun adıyla Attaleia olarak anıldı.</p>
+                </div>
+            </div>
+
+            <!-- Roma Dönemi -->
+            <div class="mb-10 ml-6 md:ml-0 relative">
+                <div class="absolute -left-10 md:-left-4 w-8 h-8 bg-orange-500 rounded-full border-4 border-white shadow"></div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h3 class="text-xl font-bold text-orange-500">M.S. 130 - Hadrian Kapısı</h3>
+                    <p class="text-slate-600">Roma İmparatoru Hadrianus'un ziyareti onuruna bugün hala ayakta olan Üç Kapılar inşa edildi.</p>
+                </div>
+            </div>
+
+            <!-- Selçuklu Dönemi -->
+            <div class="mb-10 ml-6 md:ml-0 relative">
+                <div class="absolute -left-10 md:-left-4 w-8 h-8 bg-blue-600 rounded-full border-4 border-white shadow"></div>
+                <div class="md:w-1/2 md:pr-12 md:text-right md:ml-auto md:translate-x-[-100%]">
+                    <h3 class="text-xl font-bold text-blue-600">1207 - Selçuklu Fethi</h3>
+                    <p class="text-slate-600">I. Gıyaseddin Keyhüsrev şehri Selçuklu topraklarına kattı. Şehrin simgesi Yivli Minare bu dönemde inşa edildi.</p>
+                </div>
+            </div>
+
+            <!-- Modern Dönem -->
+            <div class="mb-10 ml-6 md:ml-0 relative">
+                <div class="absolute -left-10 md:-left-4 w-8 h-8 bg-green-500 rounded-full border-4 border-white shadow"></div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h3 class="text-xl font-bold text-green-500">1980 - Turizm Hamlesi</h3>
+                    <p class="text-slate-600">Antalya, küresel ölçekte bir turizm destinasyonu haline gelerek "Türk Rivierası" olarak tanınmaya başladı.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Konum ve İstatistikler -->
+    <section id="konum" class="bg-slate-900 py-20 text-white">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-4xl font-bold mb-6 italic">Neredeyiz?</h2>
+                <p class="text-slate-400 mb-8 leading-relaxed">
+                    Türkiye'nin güneybatısında, Akdeniz kıyısında yer alan Antalya, batıda Muğla, kuzeyde Burdur ve Isparta, doğuda ise Mersin ile komşudur. 640 km'lik sahil şeridiyle Akdeniz'in en stratejik noktalarından biridir.
+                </p>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-slate-800 p-4 rounded-xl border border-slate-700">
+                        <span class="text-3xl font-bold text-blue-400 block">2.7M+</span>
+                        <span class="text-sm text-slate-400">Nüfus</span>
+                    </div>
+                    <div class="bg-slate-800 p-4 rounded-xl border border-slate-700">
+                        <span class="text-3xl font-bold text-orange-400 block">20.177</span>
+                        <span class="text-sm text-slate-400">Yüzölçümü (km²)</span>
+                    </div>
+                    <div class="bg-slate-800 p-4 rounded-xl border border-slate-700">
+                        <span class="text-3xl font-bold text-blue-400 block">19</span>
+                        <span class="text-sm text-slate-400">İlçe Sayısı</span>
+                    </div>
+                    <div class="bg-slate-800 p-4 rounded-xl border border-slate-700">
+                        <span class="text-3xl font-bold text-orange-400 block">300+</span>
+                        <span class="text-sm text-slate-400">Güneşli Gün</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-slate-800 rounded-3xl p-8 relative overflow-hidden min-h-[400px] flex items-center justify-center border border-slate-700 shadow-2xl">
+                <!-- Basit Bir Harita İllüstrasyonu Yerine Bir Görsel -->
+                <div class="text-center">
+                    <i class="fas fa-map-marked-alt text-8xl text-blue-500 opacity-20 absolute top-10 right-10"></i>
+                    <h4 class="text-2xl font-bold mb-4 relative z-10">Ulaşım Ağı</h4>
+                    <ul class="space-y-4 text-left relative z-10">
+                        <li class="flex items-center"><i class="fas fa-plane mr-3 text-blue-400"></i> Antalya Uluslararası Havalimanı</li>
+                        <li class="flex items-center"><i class="fas fa-bus mr-3 text-blue-400"></i> Türkiye'nin Her Yerinden Otobüs</li>
+                        <li class="flex items-center"><i class="fas fa-ship mr-3 text-blue-400"></i> Yat Limanı ve Kruvaziyer Port</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gezilecek Yerler -->
+    <section id="gezilecek" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+            <div>
+                <h2 class="text-3xl font-bold text-slate-900">Mutlaka Görülmesi Gerekenler</h2>
+                <p class="text-slate-500">Antik kentlerden doğa harikalarına bir seçki.</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Kaleiçi -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1590481230424-6992d99d123d?auto=format&fit=crop&q=80&w=800" alt="Kaleiçi" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold text-blue-600 bg-blue-100 px-3 py-1 rounded-full uppercase">Tarih</span>
+                    <h3 class="text-xl font-bold mt-4 mb-2">Kaleiçi (Eski Şehir)</h3>
+                    <p class="text-slate-600 text-sm">Dar sokakları, Osmanlı evleri ve tarihi limanıyla şehrin kalbi.</p>
+                </div>
+            </div>
+
+            <!-- Aspendos -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1548848221-0c2e497ed557?auto=format&fit=crop&q=80&w=800" alt="Aspendos" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold text-orange-600 bg-orange-100 px-3 py-1 rounded-full uppercase">Antik Kent</span>
+                    <h3 class="text-xl font-bold mt-4 mb-2">Aspendos Tiyatrosu</h3>
+                    <p class="text-slate-600 text-sm">Dünyanın en iyi korunmuş Roma tiyatrolarından biri, hala akustiği ile büyüleyici.</p>
+                </div>
+            </div>
+
+            <!-- Düden Şelalesi -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1518091043644-c1d445bb5120?auto=format&fit=crop&q=80&w=800" alt="Düden" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold text-green-600 bg-green-100 px-3 py-1 rounded-full uppercase">Doğa</span>
+                    <h3 class="text-xl font-bold mt-4 mb-2">Düden Şelalesi</h3>
+                    <p class="text-slate-600 text-sm">Denize dökülen görkemli sularıyla doğanın Antalya'ya sunduğu bir hediye.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plajlar Bölümü -->
+    <section id="plajlar" class="py-20 bg-blue-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 mb-2">Turkuaz Sular ve Altın Kumlar</h2>
+                <p class="text-slate-500 italic">Dünya standartlarında Mavi Bayraklı plajlar.</p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="bg-white p-8 rounded-3xl shadow-xl flex-1 min-w-[300px] max-w-md border-t-8 border-blue-500">
+                    <i class="fas fa-umbrella-beach text-4xl text-blue-500 mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Konyaaltı Plajı</h3>
+                    <ul class="space-y-3 text-slate-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Şehir merkezine çok yakın</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Mavi Bayraklı sahil</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Beydağları manzarası</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-xl flex-1 min-w-[300px] max-w-md border-t-8 border-orange-500">
+                    <i class="fas fa-sun text-4xl text-orange-500 mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Lara Plajı</h3>
+                    <ul class="space-y-3 text-slate-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> İncecik kum yapısı</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Beach club ve eğlence</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Uzun sahil şeridi</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-xl flex-1 min-w-[300px] max-w-md border-t-8 border-teal-500">
+                    <i class="fas fa-ship text-4xl text-teal-500 mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Kaputaş Plajı</h3>
+                    <ul class="space-y-3 text-slate-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Kanyon ağzında turkuaz deniz</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Kaş yolunda ikonik durak</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Doğal koruma alanı</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="text-3xl font-bold mb-6 text-blue-500">ANTALYA<span class="text-orange-500">.</span></div>
+            <div class="flex justify-center space-x-6 mb-8 text-2xl">
+                <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="text-slate-500 text-sm italic">"Dünyanın en güzel yeri Antalya'dır." - Mustafa Kemal Atatürk</p>
+            <div class="mt-8 text-xs text-slate-600 border-t border-slate-800 pt-8">
+                &copy; 2024 Antalya İnfografik Rehberi. Tüm hakları saklıdır.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+```
+                                                                                                                       
